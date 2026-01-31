@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background:linear-gradient(to right, lightgray 45%, rgb(103, 101, 216) 50%);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  height: 80vh;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0 40px;
+}
+.hero-left {
+  width: 50%;
+  background: #e5e5e5;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-left .intro {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-left span {
+  color: #777;
+  font-size: 14px;
+}
+
+.socials {
+  margin-top: 25px;
+}
+
+.socials i {
+  background: #dcdcdc;
+  padding: 12px;
+  margin-right: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hero-right {
+  width: 50%;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 60%;
+  max-width: 350px;
+}
+
+</style>
+<body>
+
+  <header class="navbar">
+    <div class="logo">TG</div>
+    <nav>
+      <a href="About.html">About me</a>
+      <a href="skills.html">Skills</a>
+       <a href ="contact.html"><button class="btn">CONTACT ME</button></a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <p class="intro">Hi, I am</p>
+      <h1>Balasubramaniyan.P</h1>
+      <span>Front-end Developer / UI Designer</span>
+
+      <div class="socials">
+        <i class="fa-regular fa-envelope"></i>
+       <i class="fa-brands fa-github"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img src="photo.jpg" alt="Profile" />
+    </div>
+  </section>
+</body>
+</html>
